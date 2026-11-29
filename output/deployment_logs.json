@@ -1,817 +1,781 @@
 [
     {
-        "commit_time": "2026-10-29T15:30:05.558486",
-        "deploy_time": "2026-10-29T18:43:48.951477",
+        "commit_time": "2026-10-30T21:45:15.116304",
+        "deploy_time": "2026-10-30T23:36:19.888318",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-10-30T00:11:52.772517",
-        "deploy_time": "2026-10-30T00:43:31.079564",
+        "commit_time": "2026-10-30T13:39:22.683725",
+        "deploy_time": "2026-10-30T17:16:34.344799",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-10-29T20:27:18.038624",
-        "deploy_time": "2026-10-29T22:40:36.902678",
+        "commit_time": "2026-10-30T14:35:56.848077",
+        "deploy_time": "2026-10-30T16:27:48.021462",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-10-30T23:43:48.116116",
-        "deploy_time": "2026-10-31T03:44:04.981996",
+        "commit_time": "2026-10-31T08:19:09.417123",
+        "deploy_time": "2026-10-31T10:58:44.329564",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-10-31T12:36:58.692008",
+        "deploy_time": "2026-10-31T15:58:42.782891",
         "failed": true,
-        "recovery_time": "2026-10-31T04:08:04.981996"
+        "recovery_time": "2026-10-31T16:03:42.782891"
     },
     {
-        "commit_time": "2026-10-31T20:04:36.386951",
-        "deploy_time": "2026-10-31T22:06:31.010129",
+        "commit_time": "2026-10-31T13:00:02.579614",
+        "deploy_time": "2026-10-31T17:47:26.483961",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-01T00:38:22.139008",
-        "deploy_time": "2026-11-01T05:37:24.458027",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-10-31T18:23:04.069251",
-        "deploy_time": "2026-10-31T21:13:18.270421",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-01T00:26:44.985976",
-        "deploy_time": "2026-11-01T01:33:14.112012",
+        "commit_time": "2026-10-31T21:58:48.452343",
+        "deploy_time": "2026-11-01T02:00:00.640137",
         "failed": true,
-        "recovery_time": "2026-11-01T01:54:14.112012"
+        "recovery_time": "2026-11-01T02:28:00.640137"
     },
     {
-        "commit_time": "2026-10-31T23:27:50.185322",
-        "deploy_time": "2026-11-01T00:39:09.303191",
+        "commit_time": "2026-10-31T23:06:59.516447",
+        "deploy_time": "2026-10-31T23:29:40.807434",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-10-31T23:14:34.088177",
-        "deploy_time": "2026-11-01T00:36:11.874767",
+        "commit_time": "2026-11-01T07:33:41.266501",
+        "deploy_time": "2026-11-01T08:08:27.792824",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-10-31T09:49:11.310542",
-        "deploy_time": "2026-10-31T10:31:55.880903",
+        "commit_time": "2026-11-01T13:48:27.035302",
+        "deploy_time": "2026-11-01T14:26:40.072488",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-02T01:23:02.504352",
-        "deploy_time": "2026-11-02T03:06:38.100547",
+        "commit_time": "2026-11-01T11:05:11.198041",
+        "deploy_time": "2026-11-01T14:08:36.946429",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-01T17:42:33.045581",
-        "deploy_time": "2026-11-01T22:37:37.092359",
+        "commit_time": "2026-11-01T23:02:23.021300",
+        "deploy_time": "2026-11-02T01:02:06.393965",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-01T21:48:24.384716",
+        "deploy_time": "2026-11-02T02:40:09.443589",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-02T22:19:32.966097",
+        "deploy_time": "2026-11-03T03:12:41.824519",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-02T22:35:43.373051",
+        "deploy_time": "2026-11-03T01:20:01.854242",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-02T11:40:45.162350",
+        "deploy_time": "2026-11-02T15:01:17.029671",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-02T18:48:25.902161",
+        "deploy_time": "2026-11-02T22:09:26.883465",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-03T07:18:09.166235",
+        "deploy_time": "2026-11-03T09:59:21.330937",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-03T09:07:15.706121",
+        "deploy_time": "2026-11-03T13:54:13.588436",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-03T11:37:29.609075",
+        "deploy_time": "2026-11-03T15:30:34.319502",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-03T14:12:39.587784",
+        "deploy_time": "2026-11-03T18:21:07.987123",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-03T14:51:37.895901",
+        "deploy_time": "2026-11-03T17:53:17.592049",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-04T00:48:08.844002",
+        "deploy_time": "2026-11-04T01:36:23.754887",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-04T11:21:55.645213",
+        "deploy_time": "2026-11-04T13:41:15.115220",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-04T15:22:56.552799",
+        "deploy_time": "2026-11-04T18:58:55.571109",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-04T19:05:35.297524",
+        "deploy_time": "2026-11-04T20:24:58.947848",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-04T18:16:24.819504",
+        "deploy_time": "2026-11-04T18:42:50.589919",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-05T07:13:26.994733",
+        "deploy_time": "2026-11-05T10:37:59.526495",
         "failed": true,
-        "recovery_time": "2026-11-01T22:53:37.092359"
+        "recovery_time": "2026-11-05T11:18:59.526495"
     },
     {
-        "commit_time": "2026-11-01T09:11:17.980788",
-        "deploy_time": "2026-11-01T10:09:59.579042",
+        "commit_time": "2026-11-05T19:37:41.900896",
+        "deploy_time": "2026-11-05T22:45:13.220236",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-03T02:19:08.376856",
-        "deploy_time": "2026-11-03T05:24:02.131398",
+        "commit_time": "2026-11-05T14:16:29.901319",
+        "deploy_time": "2026-11-05T16:07:52.492568",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-02T21:57:56.668460",
-        "deploy_time": "2026-11-02T22:51:15.696010",
+        "commit_time": "2026-11-07T01:52:16.770681",
+        "deploy_time": "2026-11-07T04:48:00.764514",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-02T16:03:25.456479",
-        "deploy_time": "2026-11-02T17:09:07.178920",
+        "commit_time": "2026-11-06T19:22:58.427069",
+        "deploy_time": "2026-11-06T19:50:54.054145",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-07T02:30:13.898235",
+        "deploy_time": "2026-11-07T06:04:32.252521",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-08T02:05:53.068302",
+        "deploy_time": "2026-11-08T05:59:44.171890",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-07T21:30:05.945952",
+        "deploy_time": "2026-11-08T00:40:46.612195",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-07T14:58:53.721059",
+        "deploy_time": "2026-11-07T18:21:12.764422",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-08T02:11:39.191420",
+        "deploy_time": "2026-11-08T05:45:29.395297",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-08T02:39:19.920900",
+        "deploy_time": "2026-11-08T03:29:38.994916",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-08T17:24:09.349567",
+        "deploy_time": "2026-11-08T18:06:09.887224",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-08T21:26:37.457559",
+        "deploy_time": "2026-11-09T01:04:05.711385",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-08T14:05:24.178635",
+        "deploy_time": "2026-11-08T15:32:05.795798",
         "failed": true,
-        "recovery_time": "2026-11-02T18:12:07.178920"
+        "recovery_time": "2026-11-08T16:31:05.795798"
     },
     {
-        "commit_time": "2026-11-03T20:49:10.402258",
-        "deploy_time": "2026-11-03T22:23:16.883819",
+        "commit_time": "2026-11-09T00:48:08.942806",
+        "deploy_time": "2026-11-09T05:06:27.587414",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-03T19:37:38.205622",
-        "deploy_time": "2026-11-03T23:44:38.787396",
+        "commit_time": "2026-11-09T01:51:31.145182",
+        "deploy_time": "2026-11-09T02:50:53.112126",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-03T07:23:31.761963",
-        "deploy_time": "2026-11-03T11:44:41.685762",
+        "commit_time": "2026-11-08T19:03:47.651584",
+        "deploy_time": "2026-11-08T23:22:09.397593",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-03T09:57:02.233686",
-        "deploy_time": "2026-11-03T11:56:55.538871",
+        "commit_time": "2026-11-08T17:59:08.488169",
+        "deploy_time": "2026-11-08T18:20:50.428973",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-04T23:51:58.559538",
-        "deploy_time": "2026-11-05T01:40:25.234768",
+        "commit_time": "2026-11-08T18:51:37.129531",
+        "deploy_time": "2026-11-08T20:43:24.742269",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-05T00:50:55.293112",
-        "deploy_time": "2026-11-05T04:42:24.249727",
+        "commit_time": "2026-11-08T16:55:55.503716",
+        "deploy_time": "2026-11-08T17:27:11.507416",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-04T14:45:58.874928",
-        "deploy_time": "2026-11-04T15:07:21.363767",
+        "commit_time": "2026-11-09T07:11:52.892670",
+        "deploy_time": "2026-11-09T09:03:15.083494",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-04T21:14:11.699623",
-        "deploy_time": "2026-11-04T21:40:54.383009",
+        "commit_time": "2026-11-09T23:01:33.709646",
+        "deploy_time": "2026-11-10T02:22:08.199210",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-05T21:30:38.375428",
-        "deploy_time": "2026-11-06T00:04:25.664362",
+        "commit_time": "2026-11-09T19:58:11.820087",
+        "deploy_time": "2026-11-09T23:45:36.042735",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-05T20:17:10.982768",
-        "deploy_time": "2026-11-05T23:37:35.902109",
+        "commit_time": "2026-11-10T09:52:13.267618",
+        "deploy_time": "2026-11-10T12:40:59.782887",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-05T16:20:37.591537",
-        "deploy_time": "2026-11-05T21:20:24.671778",
+        "commit_time": "2026-11-11T00:30:19.860081",
+        "deploy_time": "2026-11-11T03:52:05.968897",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-06T03:03:35.647101",
-        "deploy_time": "2026-11-06T04:34:34.406638",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-05T10:58:21.864866",
-        "deploy_time": "2026-11-05T13:50:30.516981",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-06T08:22:38.691656",
-        "deploy_time": "2026-11-06T09:13:49.463374",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-07T01:01:55.353199",
-        "deploy_time": "2026-11-07T01:35:08.422856",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-06T15:53:33.143498",
-        "deploy_time": "2026-11-06T20:44:36.735743",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-07T14:30:15.727837",
-        "deploy_time": "2026-11-07T15:21:15.064601",
+        "commit_time": "2026-11-10T18:15:33.364464",
+        "deploy_time": "2026-11-10T21:54:22.729852",
         "failed": true,
-        "recovery_time": "2026-11-07T15:50:15.064601"
+        "recovery_time": "2026-11-10T22:37:22.729852"
     },
     {
-        "commit_time": "2026-11-07T21:27:24.403942",
-        "deploy_time": "2026-11-08T00:04:10.924014",
+        "commit_time": "2026-11-10T21:48:18.624869",
+        "deploy_time": "2026-11-11T02:45:49.867856",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-09T00:28:29.521533",
-        "deploy_time": "2026-11-09T00:53:22.461643",
+        "commit_time": "2026-11-10T19:59:32.233987",
+        "deploy_time": "2026-11-10T20:51:10.214299",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-08T11:40:45.609527",
-        "deploy_time": "2026-11-08T15:12:33.200882",
+        "commit_time": "2026-11-11T23:33:13.718751",
+        "deploy_time": "2026-11-12T01:06:02.691159",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-08T08:59:50.664433",
-        "deploy_time": "2026-11-08T10:24:05.945424",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-08T16:20:49.036182",
-        "deploy_time": "2026-11-08T16:51:30.641339",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-09T00:54:45.828960",
-        "deploy_time": "2026-11-09T05:43:28.041551",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-09T17:25:53.995349",
-        "deploy_time": "2026-11-09T18:08:30.352398",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-09T22:36:14.812159",
-        "deploy_time": "2026-11-10T02:02:11.489528",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-09T08:21:05.649779",
-        "deploy_time": "2026-11-09T11:43:25.149535",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-09T21:47:24.414794",
-        "deploy_time": "2026-11-09T23:05:06.705466",
+        "commit_time": "2026-11-12T02:33:08.529831",
+        "deploy_time": "2026-11-12T03:02:59.531261",
         "failed": true,
-        "recovery_time": "2026-11-09T23:34:06.705466"
+        "recovery_time": "2026-11-12T03:10:59.531261"
     },
     {
-        "commit_time": "2026-11-09T14:07:37.750674",
-        "deploy_time": "2026-11-09T15:03:35.243332",
+        "commit_time": "2026-11-11T18:10:53.252695",
+        "deploy_time": "2026-11-11T20:20:46.780465",
         "failed": true,
-        "recovery_time": "2026-11-09T15:33:35.243332"
+        "recovery_time": "2026-11-11T20:37:46.780465"
     },
     {
-        "commit_time": "2026-11-09T19:34:24.751743",
-        "deploy_time": "2026-11-09T23:12:54.628385",
+        "commit_time": "2026-11-11T08:56:46.039328",
+        "deploy_time": "2026-11-11T09:27:22.436955",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-09T13:53:38.223039",
-        "deploy_time": "2026-11-09T18:30:11.665401",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-11T01:59:49.598481",
-        "deploy_time": "2026-11-11T02:25:32.220791",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-11T01:36:51.845383",
-        "deploy_time": "2026-11-11T03:41:21.857137",
+        "commit_time": "2026-11-11T19:09:02.149354",
+        "deploy_time": "2026-11-11T23:28:11.620510",
         "failed": true,
-        "recovery_time": "2026-11-11T04:07:21.857137"
+        "recovery_time": "2026-11-11T23:58:11.620510"
     },
     {
-        "commit_time": "2026-11-10T16:15:56.019915",
-        "deploy_time": "2026-11-10T16:40:06.217265",
+        "commit_time": "2026-11-12T07:50:13.668319",
+        "deploy_time": "2026-11-12T08:19:59.927131",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-10T11:02:07.560114",
-        "deploy_time": "2026-11-10T14:21:23.876850",
+        "commit_time": "2026-11-12T19:39:07.838899",
+        "deploy_time": "2026-11-12T21:22:23.612816",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-10T07:42:52.327079",
-        "deploy_time": "2026-11-10T08:18:18.229588",
+        "commit_time": "2026-11-13T21:11:30.134790",
+        "deploy_time": "2026-11-14T01:09:32.659656",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-12T00:13:14.172712",
-        "deploy_time": "2026-11-12T01:44:17.219310",
+        "commit_time": "2026-11-14T00:17:01.518928",
+        "deploy_time": "2026-11-14T00:52:18.283840",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-11T12:41:55.659998",
-        "deploy_time": "2026-11-11T17:14:35.694159",
+        "commit_time": "2026-11-14T14:03:39.909114",
+        "deploy_time": "2026-11-14T15:26:15.182239",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-11T10:14:30.320907",
-        "deploy_time": "2026-11-11T10:49:43.745508",
+        "commit_time": "2026-11-14T17:37:14.081682",
+        "deploy_time": "2026-11-14T18:37:06.767908",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-11T12:41:53.287283",
-        "deploy_time": "2026-11-11T16:26:31.524275",
+        "commit_time": "2026-11-14T19:28:09.412470",
+        "deploy_time": "2026-11-14T22:47:28.836173",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-12T02:38:51.269796",
-        "deploy_time": "2026-11-12T06:31:03.449035",
+        "commit_time": "2026-11-15T02:37:07.206065",
+        "deploy_time": "2026-11-15T02:59:11.749249",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-12T11:14:51.470511",
-        "deploy_time": "2026-11-12T15:25:03.203100",
+        "commit_time": "2026-11-14T22:48:50.333945",
+        "deploy_time": "2026-11-15T03:41:23.454027",
         "failed": true,
-        "recovery_time": "2026-11-12T16:04:03.203100"
+        "recovery_time": "2026-11-15T04:06:23.454027"
     },
     {
-        "commit_time": "2026-11-12T16:38:37.849163",
-        "deploy_time": "2026-11-12T18:59:53.590804",
+        "commit_time": "2026-11-15T23:34:41.189096",
+        "deploy_time": "2026-11-16T02:40:33.048880",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-13T23:25:33.631789",
-        "deploy_time": "2026-11-14T02:43:50.074104",
+        "commit_time": "2026-11-15T17:38:44.897804",
+        "deploy_time": "2026-11-15T21:06:58.273110",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-13T20:55:39.486556",
-        "deploy_time": "2026-11-14T01:25:06.721558",
+        "commit_time": "2026-11-15T18:50:50.555975",
+        "deploy_time": "2026-11-15T19:29:35.267626",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-13T12:17:03.727754",
-        "deploy_time": "2026-11-13T17:11:41.877696",
+        "commit_time": "2026-11-15T20:00:48.588708",
+        "deploy_time": "2026-11-15T21:42:04.636587",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-13T22:35:20.916155",
-        "deploy_time": "2026-11-14T01:07:46.547813",
+        "commit_time": "2026-11-16T15:05:52.420889",
+        "deploy_time": "2026-11-16T16:56:43.451445",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-13T20:10:50.246220",
-        "deploy_time": "2026-11-13T21:41:50.258795",
+        "commit_time": "2026-11-16T12:50:49.638317",
+        "deploy_time": "2026-11-16T16:37:17.594440",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-14T08:56:56.435116",
-        "deploy_time": "2026-11-14T13:32:22.091395",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-14T11:37:32.366962",
-        "deploy_time": "2026-11-14T12:35:25.367827",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-14T22:14:59.565257",
-        "deploy_time": "2026-11-14T22:48:49.212257",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-14T11:42:05.039734",
-        "deploy_time": "2026-11-14T15:12:31.779934",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-14T09:29:34.661873",
-        "deploy_time": "2026-11-14T12:08:40.367323",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-14T22:31:09.379933",
-        "deploy_time": "2026-11-15T03:19:20.794135",
+        "commit_time": "2026-11-16T23:19:29.079563",
+        "deploy_time": "2026-11-17T03:48:50.373710",
         "failed": true,
-        "recovery_time": "2026-11-15T03:53:20.794135"
+        "recovery_time": "2026-11-17T04:23:50.373710"
     },
     {
-        "commit_time": "2026-11-14T17:04:16.986225",
-        "deploy_time": "2026-11-14T21:33:24.378280",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-14T19:43:43.754699",
-        "deploy_time": "2026-11-14T21:21:09.688977",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-15T19:13:36.763962",
-        "deploy_time": "2026-11-15T23:17:17.344411",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-15T11:44:36.414446",
-        "deploy_time": "2026-11-15T14:26:42.200482",
+        "commit_time": "2026-11-17T08:31:04.347564",
+        "deploy_time": "2026-11-17T09:14:31.906157",
         "failed": true,
-        "recovery_time": "2026-11-15T15:07:42.200482"
+        "recovery_time": "2026-11-17T09:43:31.906157"
     },
     {
-        "commit_time": "2026-11-15T23:04:47.707896",
-        "deploy_time": "2026-11-15T23:42:16.116850",
+        "commit_time": "2026-11-17T13:42:14.872630",
+        "deploy_time": "2026-11-17T16:31:31.190892",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-15T13:25:34.385523",
-        "deploy_time": "2026-11-15T14:21:36.633956",
+        "commit_time": "2026-11-17T12:49:17.784369",
+        "deploy_time": "2026-11-17T14:58:28.534592",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-16T18:50:05.794900",
-        "deploy_time": "2026-11-16T20:18:18.651134",
+        "commit_time": "2026-11-17T09:50:18.224619",
+        "deploy_time": "2026-11-17T13:28:23.678778",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-17T00:54:24.296632",
-        "deploy_time": "2026-11-17T01:56:37.170685",
+        "commit_time": "2026-11-17T17:40:56.335508",
+        "deploy_time": "2026-11-17T19:46:03.758423",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-18T18:01:03.288075",
+        "deploy_time": "2026-11-18T19:23:33.990503",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-18T15:00:10.685731",
+        "deploy_time": "2026-11-18T19:10:27.427084",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-18T09:23:11.970694",
+        "deploy_time": "2026-11-18T13:18:23.873099",
         "failed": true,
-        "recovery_time": "2026-11-17T02:49:37.170685"
+        "recovery_time": "2026-11-18T14:00:23.873099"
     },
     {
-        "commit_time": "2026-11-16T14:19:12.122642",
-        "deploy_time": "2026-11-16T15:06:59.607127",
+        "commit_time": "2026-11-19T11:40:07.092623",
+        "deploy_time": "2026-11-19T12:34:10.765108",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-16T23:29:36.447806",
-        "deploy_time": "2026-11-17T03:09:09.753794",
+        "commit_time": "2026-11-20T02:30:18.733389",
+        "deploy_time": "2026-11-20T07:03:38.508062",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-16T11:39:54.551611",
-        "deploy_time": "2026-11-16T16:31:46.122669",
+        "commit_time": "2026-11-19T22:23:32.433761",
+        "deploy_time": "2026-11-20T00:29:52.593579",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-16T19:46:36.278987",
-        "deploy_time": "2026-11-16T23:30:34.210901",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-16T13:56:29.217904",
-        "deploy_time": "2026-11-16T17:31:15.273954",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-17T13:32:13.058143",
-        "deploy_time": "2026-11-17T16:15:45.148146",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-18T02:07:30.526964",
-        "deploy_time": "2026-11-18T04:05:04.580128",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-17T22:48:07.035572",
-        "deploy_time": "2026-11-18T01:38:46.573141",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-18T02:24:51.795332",
-        "deploy_time": "2026-11-18T07:06:17.662210",
+        "commit_time": "2026-11-20T12:35:15.093150",
+        "deploy_time": "2026-11-20T16:17:31.929958",
         "failed": true,
-        "recovery_time": "2026-11-18T07:17:17.662210"
+        "recovery_time": "2026-11-20T16:39:31.929958"
     },
     {
-        "commit_time": "2026-11-17T10:16:18.011019",
-        "deploy_time": "2026-11-17T14:05:54.502863",
+        "commit_time": "2026-11-20T22:36:50.272639",
+        "deploy_time": "2026-11-21T01:26:57.069262",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-17T10:49:36.701170",
-        "deploy_time": "2026-11-17T15:12:15.201166",
+        "commit_time": "2026-11-21T19:38:48.745651",
+        "deploy_time": "2026-11-21T20:16:33.429870",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-18T16:50:36.841136",
-        "deploy_time": "2026-11-18T19:20:29.566051",
+        "commit_time": "2026-11-21T20:43:39.874744",
+        "deploy_time": "2026-11-22T00:23:42.038025",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-18T11:31:52.683066",
-        "deploy_time": "2026-11-18T14:40:11.769223",
+        "commit_time": "2026-11-21T22:23:15.178038",
+        "deploy_time": "2026-11-21T23:20:50.531226",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-18T18:24:18.717368",
-        "deploy_time": "2026-11-18T21:22:18.092558",
+        "commit_time": "2026-11-21T20:06:33.557927",
+        "deploy_time": "2026-11-21T20:44:24.321461",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-18T19:58:56.479525",
-        "deploy_time": "2026-11-18T21:34:42.011580",
+        "commit_time": "2026-11-21T17:44:16.662883",
+        "deploy_time": "2026-11-21T20:50:33.785275",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-19T14:42:53.356193",
-        "deploy_time": "2026-11-19T16:30:39.411865",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-19T17:35:55.694268",
-        "deploy_time": "2026-11-19T20:44:33.040235",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-19T22:55:36.148455",
-        "deploy_time": "2026-11-19T23:53:37.782590",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-20T21:13:42.809431",
-        "deploy_time": "2026-11-20T22:30:12.123955",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-21T00:48:25.022044",
-        "deploy_time": "2026-11-21T02:10:52.794381",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-20T20:58:09.299944",
-        "deploy_time": "2026-11-20T23:26:45.319317",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-21T01:12:29.491944",
-        "deploy_time": "2026-11-21T03:34:32.669356",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-21T22:06:01.292306",
-        "deploy_time": "2026-11-22T00:03:38.998945",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-21T13:55:09.377752",
-        "deploy_time": "2026-11-21T16:30:57.127905",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-22T01:03:50.167776",
-        "deploy_time": "2026-11-22T03:58:04.949959",
+        "commit_time": "2026-11-23T00:21:54.040276",
+        "deploy_time": "2026-11-23T05:12:52.280422",
         "failed": true,
-        "recovery_time": "2026-11-22T04:30:04.949959"
+        "recovery_time": "2026-11-23T05:58:52.280422"
     },
     {
-        "commit_time": "2026-11-22T01:14:56.010589",
-        "deploy_time": "2026-11-22T02:13:38.083969",
+        "commit_time": "2026-11-23T00:16:55.720927",
+        "deploy_time": "2026-11-23T00:43:19.467936",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-22T02:21:27.044258",
-        "deploy_time": "2026-11-22T03:06:35.557412",
+        "commit_time": "2026-11-22T15:22:43.944652",
+        "deploy_time": "2026-11-22T17:36:44.958243",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-22T21:43:28.072866",
-        "deploy_time": "2026-11-23T01:52:01.902600",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-22T19:05:24.384623",
-        "deploy_time": "2026-11-22T23:31:09.769920",
+        "commit_time": "2026-11-22T22:34:59.286341",
+        "deploy_time": "2026-11-23T01:43:22.849634",
         "failed": true,
-        "recovery_time": "2026-11-22T23:53:09.769920"
+        "recovery_time": "2026-11-23T02:11:22.849634"
     },
     {
-        "commit_time": "2026-11-22T09:04:14.785613",
-        "deploy_time": "2026-11-22T13:35:00.512382",
+        "commit_time": "2026-11-22T17:23:28.151455",
+        "deploy_time": "2026-11-22T21:24:05.244782",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-23T17:23:36.265500",
-        "deploy_time": "2026-11-23T20:45:24.512626",
+        "commit_time": "2026-11-22T18:54:45.562408",
+        "deploy_time": "2026-11-22T19:30:56.509544",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-23T12:36:27.733616",
-        "deploy_time": "2026-11-23T16:12:38.365227",
+        "commit_time": "2026-11-22T21:30:50.740512",
+        "deploy_time": "2026-11-23T01:28:06.234206",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-24T01:08:05.449532",
-        "deploy_time": "2026-11-24T03:48:40.367224",
+        "commit_time": "2026-11-23T18:28:55.095744",
+        "deploy_time": "2026-11-23T22:54:49.149471",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-24T01:26:19.144171",
-        "deploy_time": "2026-11-24T05:10:46.494843",
+        "commit_time": "2026-11-23T16:34:07.923836",
+        "deploy_time": "2026-11-23T21:08:50.480152",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-23T11:10:34.221100",
-        "deploy_time": "2026-11-23T12:43:47.071321",
+        "commit_time": "2026-11-24T00:53:27.752787",
+        "deploy_time": "2026-11-24T02:51:11.392701",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-24T00:34:37.700949",
-        "deploy_time": "2026-11-24T05:14:19.149466",
+        "commit_time": "2026-11-23T16:57:25.218256",
+        "deploy_time": "2026-11-23T17:30:49.128687",
         "failed": false,
         "recovery_time": null
     },
     {
-        "commit_time": "2026-11-23T13:36:49.631443",
-        "deploy_time": "2026-11-23T15:06:18.330167",
+        "commit_time": "2026-11-24T06:52:17.043925",
+        "deploy_time": "2026-11-24T07:27:48.528679",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-24T19:01:42.238413",
+        "deploy_time": "2026-11-24T20:58:50.365774",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-24T09:20:32.559475",
+        "deploy_time": "2026-11-24T12:12:36.991062",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-24T16:25:02.182888",
+        "deploy_time": "2026-11-24T19:21:43.742148",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-25T12:17:19.602902",
+        "deploy_time": "2026-11-25T15:40:40.407883",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-25T13:16:12.009115",
+        "deploy_time": "2026-11-25T16:51:28.388578",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-25T13:08:36.069484",
+        "deploy_time": "2026-11-25T13:58:42.591053",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-25T23:34:15.349226",
+        "deploy_time": "2026-11-26T04:17:26.930442",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-25T12:23:10.219362",
+        "deploy_time": "2026-11-25T16:55:48.431585",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-26T10:09:17.477411",
+        "deploy_time": "2026-11-26T10:35:31.107150",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-26T10:27:38.034655",
+        "deploy_time": "2026-11-26T12:40:11.645749",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-26T18:33:58.004430",
+        "deploy_time": "2026-11-26T20:06:12.758485",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-27T02:31:13.402341",
+        "deploy_time": "2026-11-27T04:05:13.755387",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-27T20:56:59.919908",
+        "deploy_time": "2026-11-27T22:43:56.421003",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-27T07:06:56.446509",
+        "deploy_time": "2026-11-27T08:30:45.386728",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-27T12:59:57.551643",
+        "deploy_time": "2026-11-27T17:07:05.237916",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-27T08:51:37.564909",
+        "deploy_time": "2026-11-27T09:26:00.023393",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-28T06:52:41.151981",
+        "deploy_time": "2026-11-28T09:20:19.148892",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-28T08:01:47.123387",
+        "deploy_time": "2026-11-28T10:31:10.958854",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-28T16:13:26.973914",
+        "deploy_time": "2026-11-28T21:02:13.110072",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-28T06:56:48.473730",
+        "deploy_time": "2026-11-28T09:45:52.797136",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-28T12:58:06.759303",
+        "deploy_time": "2026-11-28T14:23:13.219312",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-28T14:42:56.136393",
+        "deploy_time": "2026-11-28T15:12:38.519697",
+        "failed": false,
+        "recovery_time": null
+    },
+    {
+        "commit_time": "2026-11-28T09:00:29.206789",
+        "deploy_time": "2026-11-28T13:03:58.893500",
         "failed": true,
-        "recovery_time": "2026-11-23T15:40:18.330167"
+        "recovery_time": "2026-11-28T13:35:58.893500"
     },
     {
-        "commit_time": "2026-11-24T16:17:11.246374",
-        "deploy_time": "2026-11-24T18:42:47.334942",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-24T07:55:22.429623",
-        "deploy_time": "2026-11-24T08:28:41.142168",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-24T12:31:19.876036",
-        "deploy_time": "2026-11-24T14:03:15.619518",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-24T22:03:33.165868",
-        "deploy_time": "2026-11-25T01:00:17.738212",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-24T15:52:03.577869",
-        "deploy_time": "2026-11-24T19:24:51.084017",
-        "failed": true,
-        "recovery_time": "2026-11-24T19:44:51.084017"
-    },
-    {
-        "commit_time": "2026-11-25T13:38:07.214685",
-        "deploy_time": "2026-11-25T14:09:09.107383",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-25T18:57:45.415148",
-        "deploy_time": "2026-11-25T22:36:46.907962",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-25T07:40:26.815694",
-        "deploy_time": "2026-11-25T08:18:25.045817",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-26T19:33:09.040528",
-        "deploy_time": "2026-11-26T22:20:33.698792",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-26T17:41:37.850362",
-        "deploy_time": "2026-11-26T22:33:48.874275",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-26T17:43:55.140301",
-        "deploy_time": "2026-11-26T19:18:02.665205",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-26T19:31:56.265949",
-        "deploy_time": "2026-11-26T21:50:46.832337",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-26T17:14:51.120672",
-        "deploy_time": "2026-11-26T17:55:59.493456",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-26T19:58:54.385013",
-        "deploy_time": "2026-11-26T20:37:45.637662",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-27T21:38:02.341570",
-        "deploy_time": "2026-11-28T00:29:59.374271",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-27T19:32:06.882203",
-        "deploy_time": "2026-11-27T20:30:25.167616",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-27T07:12:41.797110",
-        "deploy_time": "2026-11-27T11:48:54.747963",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-27T14:46:14.302472",
-        "deploy_time": "2026-11-27T18:48:58.710894",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-27T08:36:33.732147",
-        "deploy_time": "2026-11-27T09:12:33.595558",
-        "failed": true,
-        "recovery_time": "2026-11-27T09:44:33.595558"
-    },
-    {
-        "commit_time": "2026-11-27T22:10:28.923485",
-        "deploy_time": "2026-11-28T00:10:30.690730",
-        "failed": false,
-        "recovery_time": null
-    },
-    {
-        "commit_time": "2026-11-27T13:38:32.407208",
-        "deploy_time": "2026-11-27T15:52:34.482342",
+        "commit_time": "2026-11-28T22:20:41.753560",
+        "deploy_time": "2026-11-28T23:32:14.943419",
         "failed": false,
         "recovery_time": null
     }
